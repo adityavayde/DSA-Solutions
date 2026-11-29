@@ -4,7 +4,8 @@
 
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-105%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -16,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/process-restricted-friend-requests/)
 
 ## Solved On
-29 Nov 2026 at 11:27 pm
+29 Nov 2026 at 11:29 pm
 
 ---
 
@@ -86,8 +87,10 @@ Request 3: Person 3 and person 4 cannot be friends since person 0 and person 1 w
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
-- **Language:** Java
+### [solution2.cpp](./solution2.cpp)
+- **Language:** C++
+- **Runtime:** 105 ms
+- **Memory:** 26 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
