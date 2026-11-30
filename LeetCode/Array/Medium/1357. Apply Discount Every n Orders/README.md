@@ -5,7 +5,7 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-15%20ms-blue?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-20%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/apply-discount-every-n-orders/)
 
 ## Solved On
-30 Nov 2026 at 10:56 am
+30 Nov 2026 at 10:57 am
 
 ---
 
@@ -86,9 +86,9 @@ cashier.getBill([2,3,5],[5,3,2]);                    // return 2500.0.  7<sup>th
 
 ## Solutions
 
-### [solution1.cpp](./solution1.cpp)
+### [solution2.cpp](./solution2.cpp)
 - **Language:** C++
-- **Runtime:** 15 ms
+- **Runtime:** 20 ms
 - **Memory:** 131.8 MB
 
 ---
