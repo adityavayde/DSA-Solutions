@@ -1,4 +1,5 @@
-# M
+# M-Coloring Problem
+
 
 <div align="left">
 
