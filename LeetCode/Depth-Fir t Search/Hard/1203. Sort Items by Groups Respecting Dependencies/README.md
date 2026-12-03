@@ -5,6 +5,7 @@
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-42%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -68,8 +69,10 @@
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
+### [solution2.java](./solution2.java)
 - **Language:** Java
+- **Runtime:** 42 ms
+- **Memory:** 75.4 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
