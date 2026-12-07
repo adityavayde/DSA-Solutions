@@ -4,8 +4,8 @@
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-3%20ms-blue?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-5%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -72,10 +72,10 @@ It can be shown that if we place only one food bucket, one of the hamsters will 
 
 ## Solutions
 
-### [solution2.cpp](./solution2.cpp)
-- **Language:** C++
-- **Runtime:** 3 ms
-- **Memory:** 13 MB
+### [solution2.java](./solution2.java)
+- **Language:** Java
+- **Runtime:** 5 ms
+- **Memory:** 45.8 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
