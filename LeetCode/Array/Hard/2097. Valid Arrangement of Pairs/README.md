@@ -5,6 +5,7 @@
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-434%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -80,8 +81,10 @@ end<sub>1</sub> = 1 == 1 = start<sub>2</sub>
 
 ## Solutions
 
-### [solution3.cpp](./solution3.cpp)
+### [solution4.cpp](./solution4.cpp)
 - **Language:** C++
+- **Runtime:** 434 ms
+- **Memory:** 330.9 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
