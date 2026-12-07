@@ -4,8 +4,7 @@
 
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-254%20ms-blue?style=for-the-badge)
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
 
 </div>
 
@@ -17,7 +16,7 @@
 [View Problem](https://leetcode.com/problems/valid-arrangement-of-pairs/)
 
 ## Solved On
-06 Dec 2026 at 05:02 pm
+07 Dec 2026 at 10:29 am
 
 ---
 
@@ -81,10 +80,8 @@ end<sub>1</sub> = 1 == 1 = start<sub>2</sub>
 
 ## Solutions
 
-### [solution2.java](./solution2.java)
-- **Language:** Java
-- **Runtime:** 254 ms
-- **Memory:** 269.8 MB
+### [solution3.cpp](./solution3.cpp)
+- **Language:** C++
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
