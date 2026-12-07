@@ -5,7 +5,7 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-1%20ms-blue?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-3%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/)
 
 ## Solved On
-07 Dec 2026 at 06:34 pm
+07 Dec 2026 at 06:35 pm
 
 ---
 
@@ -72,9 +72,9 @@ It can be shown that if we place only one food bucket, one of the hamsters will 
 
 ## Solutions
 
-### [solution1.cpp](./solution1.cpp)
+### [solution2.cpp](./solution2.cpp)
 - **Language:** C++
-- **Runtime:** 1 ms
+- **Runtime:** 3 ms
 - **Memory:** 13 MB
 
 ---
