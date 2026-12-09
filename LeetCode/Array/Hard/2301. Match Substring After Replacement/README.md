@@ -5,7 +5,7 @@
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-465%20ms-blue?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-280%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/match-substring-after-replacement/)
 
 ## Solved On
-09 Dec 2026 at 04:55 pm
+09 Dec 2026 at 04:56 pm
 
 ---
 
@@ -79,10 +79,10 @@ Now sub = &quot;l33tb&quot; is a substring of s, so we return true.
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
+### [solution2.java](./solution2.java)
 - **Language:** Java
-- **Runtime:** 465 ms
-- **Memory:** 45.8 MB
+- **Runtime:** 280 ms
+- **Memory:** 46.5 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
