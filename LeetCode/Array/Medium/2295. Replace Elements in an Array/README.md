@@ -4,8 +4,8 @@
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-51%20ms-blue?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-56%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/replace-elements-in-an-array/)
 
 ## Solved On
-11 Dec 2026 at 12:41 am
+11 Dec 2026 at 12:42 am
 
 ---
 
@@ -77,10 +77,10 @@ We return the array [2,1].
 
 ## Solutions
 
-### [solution2.cpp](./solution2.cpp)
-- **Language:** C++
-- **Runtime:** 51 ms
-- **Memory:** 124.3 MB
+### [solution1.java](./solution1.java)
+- **Language:** Java
+- **Runtime:** 56 ms
+- **Memory:** 142.7 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
