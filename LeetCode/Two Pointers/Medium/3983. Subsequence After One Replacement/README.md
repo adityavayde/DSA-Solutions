@@ -4,8 +4,7 @@
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-31%20ms-blue?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
 
 </div>
 
@@ -17,7 +16,7 @@
 [View Problem](https://leetcode.com/problems/subsequence-after-one-replacement/)
 
 ## Solved On
-11 Dec 2026 at 10:42 am
+11 Dec 2026 at 09:00 pm
 
 ---
 
@@ -72,10 +71,8 @@
 
 ## Solutions
 
-### [solution3.cpp](./solution3.cpp)
-- **Language:** C++
-- **Runtime:** 31 ms
-- **Memory:** 36.2 MB
+### [solution1.java](./solution1.java)
+- **Language:** Java
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
