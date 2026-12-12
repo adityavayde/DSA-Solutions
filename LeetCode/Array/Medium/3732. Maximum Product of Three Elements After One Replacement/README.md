@@ -4,8 +4,8 @@
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-59%20ms-blue?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-5%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/)
 
 ## Solved On
-12 Dec 2026 at 06:08 pm
+12 Dec 2026 at 06:09 pm
 
 ---
 
@@ -85,10 +85,10 @@ The maximum product is 1200000.</div>
 
 ## Solutions
 
-### [solution2.cpp](./solution2.cpp)
-- **Language:** C++
-- **Runtime:** 59 ms
-- **Memory:** 124.4 MB
+### [solution1.java](./solution1.java)
+- **Language:** Java
+- **Runtime:** 5 ms
+- **Memory:** 96.8 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
