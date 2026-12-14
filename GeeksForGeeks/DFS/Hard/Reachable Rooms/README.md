@@ -1,0 +1,39 @@
+# Reachable Rooms
+
+<div align="left">
+
+![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
+![Platform: GeeksForGeeks](https://img.shields.io/badge/Platform-GeeksForGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+
+</div>
+
+## Difficulty: Hard
+
+## Platform: GeeksForGeeks
+
+## Problem Link
+[View Problem](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1)
+
+## Solved On
+14 Dec 2026 at 10:21 am
+
+---
+
+## Problem Description
+
+<p data-pm-slice="1 1 []"><span style="font-size: 14pt;">Given a directed graph with <strong>n</strong> rooms and unidirectional gates represented by a 2D array <strong>gates[][]</strong>, where each gate connects one room to another, find the number of rooms that are reachable from all other rooms.</span></p><p><span style="font-size: 14pt;">A room is considered <strong>reachable</strong> from another room if there exists a direct gate or a path consisting of one or more gates connecting them.</span></p><p><span style="font-size: 14pt;">Return the total number of rooms that can be reached from every other room.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input:</strong> n = 5, gates[][] = [[1, 2], [2, 3], [3, 4], [4, 3], [5, 4]]
+<strong>Output:</strong>&nbsp;2
+<strong>Explanation: </strong>Vertices 3 and 4 are reachable from all rooms.
+<img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/704857/Web/Other/blobid0_1745301369.jpg" width="420" height="186"> <br>Rooms 3 and 4 form a cycle, so each of them is reachable from the other. Also, rooms 1, 2, and 5 can reach this group of rooms. </span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>n = 2, gates[][] = [[1, 2]]
+<strong>Output: </strong>1<br><strong style="font-size: 14pt;">Explanation:</strong><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;"><strong> </strong></span>There is a directed gate from room 1 to room 2. Therefore, room 2 is reachable from every other room, whereas room 1 is not reachable from room 2. Hence, the answer is 1.</span></pre>
+
+---
+
+## Solutions
+
+### [solution1.java](./solution1.java)
+- **Language:** Java
+
+---
+*Auto-committed via [SyncCodeX Extension](https://github.com)*
