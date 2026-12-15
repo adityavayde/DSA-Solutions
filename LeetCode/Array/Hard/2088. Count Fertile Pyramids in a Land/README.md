@@ -4,8 +4,8 @@
 
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-11msBeats89.47%25Memory67.88MBBeats84.21%25-blue?style=for-the-badge)
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-13%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/)
 
 ## Solved On
-15 Dec 2026 at 08:23 pm
+15 Dec 2026 at 08:36 pm
 
 ---
 
@@ -88,10 +88,10 @@ The total number of plots is 7 + 6 = 13.
 
 ## Solutions
 
-### [solution2.java](./solution2.java)
-- **Language:** Java
-- **Runtime:** 11msBeats89.47%Memory67.88MBBeats84.21%
-- **Memory:** Runtime11msBeats89.47%Memory67.88MBBeats84.21%
+### [solution2.cpp](./solution2.cpp)
+- **Language:** C++
+- **Runtime:** 13 ms
+- **Memory:** 43.8 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
