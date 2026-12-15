@@ -5,7 +5,7 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-45%20ms-blue?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-215%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/find-all-groups-of-farmland/)
 
 ## Solved On
-15 Dec 2026 at 09:00 pm
+15 Dec 2026 at 09:01 pm
 
 ---
 
@@ -75,10 +75,10 @@ There are no groups of farmland.
 
 ## Solutions
 
-### [solution1.cpp](./solution1.cpp)
+### [solution2.cpp](./solution2.cpp)
 - **Language:** C++
-- **Runtime:** 45 ms
-- **Memory:** 74.3 MB
+- **Runtime:** 215 ms
+- **Memory:** 215.7 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
