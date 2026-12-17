@@ -4,8 +4,8 @@
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-108%20ms-blue?style=for-the-badge)
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-17%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/)
 
 ## Solved On
-17 Dec 2026 at 07:20 pm
+17 Dec 2026 at 07:21 pm
 
 ---
 
@@ -74,10 +74,10 @@
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
-- **Language:** Java
-- **Runtime:** 108 ms
-- **Memory:** 206 MB
+### [solution2.cpp](./solution2.cpp)
+- **Language:** C++
+- **Runtime:** 17 ms
+- **Memory:** 208.6 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
