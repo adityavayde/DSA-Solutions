@@ -5,7 +5,7 @@
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-34%20ms-blue?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-2%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -83,10 +83,10 @@ The minimum total cost possible can be achieved by dividing <code>nums</code> in
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
+### [solution2.java](./solution2.java)
 - **Language:** Java
-- **Runtime:** 34 ms
-- **Memory:** 46.4 MB
+- **Runtime:** 2 ms
+- **Memory:** 46 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
