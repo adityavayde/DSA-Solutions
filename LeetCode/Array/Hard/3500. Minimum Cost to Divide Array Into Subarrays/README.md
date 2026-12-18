@@ -4,8 +4,8 @@
 
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-35%20ms-blue?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-78%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/)
 
 ## Solved On
-18 Dec 2026 at 08:38 pm
+18 Dec 2026 at 08:39 pm
 
 ---
 
@@ -83,10 +83,10 @@ The minimum total cost possible can be achieved by dividing <code>nums</code> in
 
 ## Solutions
 
-### [solution4.cpp](./solution4.cpp)
-- **Language:** C++
-- **Runtime:** 35 ms
-- **Memory:** 49.9 MB
+### [solution3.java](./solution3.java)
+- **Language:** Java
+- **Runtime:** 78 ms
+- **Memory:** 46.5 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
