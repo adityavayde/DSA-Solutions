@@ -4,8 +4,8 @@
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-10B981?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-1%20ms-blue?style=for-the-badge)
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-0%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
 
 ## Solved On
-19 Dec 2026 at 09:44 pm
+19 Dec 2026 at 09:46 pm
 
 ---
 
@@ -61,10 +61,10 @@ It is impossible to make s using a prefix of arr.</pre>
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
-- **Language:** Java
-- **Runtime:** 1 ms
-- **Memory:** 42.9 MB
+### [solution2.cpp](./solution2.cpp)
+- **Language:** C++
+- **Runtime:** 0 ms
+- **Memory:** 17.2 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
