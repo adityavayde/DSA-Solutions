@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
 
 ## Solved On
-19 Dec 2026 at 09:46 pm
+19 Dec 2026 at 09:47 pm
 
 ---
 
@@ -61,10 +61,10 @@ It is impossible to make s using a prefix of arr.</pre>
 
 ## Solutions
 
-### [solution2.java](./solution2.java)
+### [solution3.java](./solution3.java)
 - **Language:** Java
 - **Runtime:** 1 ms
-- **Memory:** 43.8 MB
+- **Memory:** 43.4 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
