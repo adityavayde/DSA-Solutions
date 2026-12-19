@@ -61,10 +61,10 @@ It is impossible to make s using a prefix of arr.</pre>
 
 ## Solutions
 
-### [solution2.cpp](./solution2.cpp)
+### [solution3.cpp](./solution3.cpp)
 - **Language:** C++
 - **Runtime:** 0 ms
-- **Memory:** 17.2 MB
+- **Memory:** 16.5 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
