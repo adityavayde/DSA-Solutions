@@ -5,7 +5,7 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-AcceptedRuntime%3A%200%20ms-blue?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-19%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/sum-of-subarray-ranges/)
 
 ## Solved On
-20 Dec 2026 at 06:07 pm
+20 Dec 2026 at 06:08 pm
 
 ---
 
@@ -82,9 +82,10 @@ So the sum of all ranges is 0 + 0 + 0 + 2 + 0 + 2 = 4.
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
+### [solution2.java](./solution2.java)
 - **Language:** Java
-- **Runtime:** AcceptedRuntime: 0 ms
+- **Runtime:** 19 ms
+- **Memory:** 46.6 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
