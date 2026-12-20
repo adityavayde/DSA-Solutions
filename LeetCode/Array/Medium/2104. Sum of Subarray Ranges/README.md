@@ -5,7 +5,7 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-15%20ms-blue?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-42%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -82,10 +82,10 @@ So the sum of all ranges is 0 + 0 + 0 + 2 + 0 + 2 = 4.
 
 ## Solutions
 
-### [solution3.java](./solution3.java)
+### [solution4.java](./solution4.java)
 - **Language:** Java
-- **Runtime:** 15 ms
-- **Memory:** 45.8 MB
+- **Runtime:** 42 ms
+- **Memory:** 46 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
