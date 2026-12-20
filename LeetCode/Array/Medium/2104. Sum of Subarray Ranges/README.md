@@ -5,7 +5,7 @@
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-17%20ms-blue?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-5%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/sum-of-subarray-ranges/)
 
 ## Solved On
-20 Dec 2026 at 06:12 pm
+20 Dec 2026 at 06:14 pm
 
 ---
 
@@ -82,10 +82,10 @@ So the sum of all ranges is 0 + 0 + 0 + 2 + 0 + 2 = 4.
 
 ## Solutions
 
-### [solution3.cpp](./solution3.cpp)
+### [solution4.cpp](./solution4.cpp)
 - **Language:** C++
-- **Runtime:** 17 ms
-- **Memory:** 13.8 MB
+- **Runtime:** 5 ms
+- **Memory:** 15.9 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
