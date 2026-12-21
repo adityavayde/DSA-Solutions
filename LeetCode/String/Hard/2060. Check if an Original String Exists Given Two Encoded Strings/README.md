@@ -4,8 +4,8 @@
 
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-390msBeats10.71%25Memory283.63MBBeats14.29%25-blue?style=for-the-badge)
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-154%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -17,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/)
 
 ## Solved On
-21 Dec 2026 at 08:14 pm
+21 Dec 2026 at 08:15 pm
 
 ---
 
@@ -99,10 +99,10 @@
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
-- **Language:** Java
-- **Runtime:** 390msBeats10.71%Memory283.63MBBeats14.29%
-- **Memory:** Runtime390msBeats10.71%Memory283.63MBBeats14.29%
+### [solution2.cpp](./solution2.cpp)
+- **Language:** C++
+- **Runtime:** 154 ms
+- **Memory:** 22.6 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
