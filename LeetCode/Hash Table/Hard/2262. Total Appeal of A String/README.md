@@ -5,6 +5,7 @@
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-4%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -72,8 +73,10 @@ The total sum is 4 + 6 + 6 + 4 = 20.
 
 ## Solutions
 
-### [solution1.cpp](./solution1.cpp)
+### [solution2.cpp](./solution2.cpp)
 - **Language:** C++
+- **Runtime:** 4 ms
+- **Memory:** 14 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
