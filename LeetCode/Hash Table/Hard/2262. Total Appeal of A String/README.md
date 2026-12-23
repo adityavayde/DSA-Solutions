@@ -73,10 +73,10 @@ The total sum is 4 + 6 + 6 + 4 = 20.
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
+### [solution2.java](./solution2.java)
 - **Language:** Java
 - **Runtime:** 6 ms
-- **Memory:** 46.5 MB
+- **Memory:** 46.4 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
