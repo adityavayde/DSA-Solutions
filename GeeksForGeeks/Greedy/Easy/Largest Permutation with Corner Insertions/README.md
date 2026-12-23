@@ -1,0 +1,35 @@
+# Largest Permutation with Corner Insertions
+
+<div align="left">
+
+![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-10B981?style=for-the-badge)
+![Platform: GeeksForGeeks](https://img.shields.io/badge/Platform-GeeksForGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+
+</div>
+
+## Difficulty: Easy
+
+## Platform: GeeksForGeeks
+
+## Problem Link
+[View Problem](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1)
+
+## Solved On
+23 Dec 2026 at 11:33 am
+
+---
+
+## Problem Description
+
+<p>Given an array <strong>arr[]</strong> of positive integers, construct a result array with the lexicographically largest possible permutation and the following conditions.</p><ul><li>Result array is&nbsp;initially empty.</li><li>Process the elements of arr[] from left to right.</li><li>For each processed element of arr[], insert it either at the beginning or at the end of the result array.</li></ul><p><strong><span style="font-size: 18.6667px;">Examples:</span></strong></p><pre><span style="font-size: 18.6667px;"><strong>Input:</strong> arr[] = [3, 1, 2, 4]</span><br><span style="font-size: 18.6667px;"><strong>Output:</strong> [4, 3, 1, 2]</span><br><span style="font-size: 14pt;"><strong>Explanation:</strong> Insert 3 into the empty array. Append 1 and 2 at the end, then insert 4 at the beginning to obtain the lexicographically largest permutation.</span><span style="font-size: 18.6667px;"><br></span></pre><pre><span style="font-size: 14pt;"><strong>Input:</strong> arr[] = [2, 5, 1, 7, 3]</span><br><span style="font-size: 14pt;"><strong>Output:</strong> [7, 5, 2, 1, 3]</span><br><span style="font-size: 14pt;"><strong>Explanation:</strong> Insert 2 at the beginning, followed by 5 and 7 at the beginning. Append 1 and 3 at the end to obtain the lexicographically largest permutation.</span><span style="font-size: 18.6667px;"><br></span></pre><pre><span style="font-size: 14pt;"><strong>Input:</strong> arr[] = [1, 2, 3, 4]</span><br><span style="font-size: 14pt;"><strong>Output:</strong> [4, 3, 2, 1]</span><br><span style="font-size: 14pt;"><strong>Explanation:</strong> Insert each element at the beginning to obtain the lexicographically largest permutation.</span></pre>
+
+---
+
+## Solutions
+
+### [solution1.java](./solution1.java)
+- **Language:** Java
+
+---
+*Auto-committed via [SyncCodeX Extension](https://github.com)*
