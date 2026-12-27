@@ -1,0 +1,77 @@
+# 3894. Traffic Signal Color
+
+<div align="left">
+
+![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-10B981?style=for-the-badge)
+![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+
+</div>
+
+## Difficulty: Easy
+
+## Platform: LeetCode
+
+## Problem Link
+[View Problem](https://leetcode.com/problems/traffic-signal-color/)
+
+## Solved On
+27 Dec 2026 at 12:39 pm
+
+---
+
+## Problem Description
+
+<p>You are given an integer <code>timer</code> representing the remaining time (in seconds) on a traffic signal.</p>
+
+<p>The signal follows these rules:</p>
+
+<ul>
+	<li>If <code>timer == 0</code>, the signal is <code>&quot;Green&quot;</code></li>
+	<li>If <code>timer == 30</code>, the signal is <code>&quot;Orange&quot;</code></li>
+	<li>If <code>30 &lt; timer &lt;= 90</code>, the signal is <code>&quot;Red&quot;</code></li>
+</ul>
+
+<p>Return the current state of the signal. If none of the above conditions are met, return <code>&quot;Invalid&quot;</code>.</p>
+
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">timer = 60</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">&quot;Red&quot;</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>Since <code>timer = 60</code>, and <code>30 &lt; timer &lt;= 90</code>, the answer is <code>&quot;Red&quot;</code>.</p>
+</div>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">timer = 5</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">&quot;Invalid&quot;</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>Since <code>timer = 5</code>, it does not satisfy any of the given conditions, the answer is <code>&quot;Invalid&quot;</code>.</p>
+</div>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>0 &lt;= timer &lt;= 1000</code></li>
+</ul>
+
+---
+
+## Solutions
+
+### [solution1.cpp](./solution1.cpp)
+- **Language:** C++
+
+---
+*Auto-committed via [SyncCodeX Extension](https://github.com)*
