@@ -4,7 +4,8 @@
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-10B981?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-3%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -16,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/toggle-light-bulbs/)
 
 ## Solved On
-27 Dec 2026 at 07:09 pm
+27 Dec 2026 at 07:10 pm
 
 ---
 
@@ -82,8 +83,10 @@
 
 ## Solutions
 
-### [solution3.cpp](./solution3.cpp)
-- **Language:** C++
+### [solution3.java](./solution3.java)
+- **Language:** Java
+- **Runtime:** 3 ms
+- **Memory:** 46.2 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
