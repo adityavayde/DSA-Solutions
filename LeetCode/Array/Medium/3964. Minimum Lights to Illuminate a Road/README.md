@@ -4,7 +4,8 @@
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-F59E0B?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-9%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -16,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/)
 
 ## Solved On
-28 Dec 2026 at 09:24 am
+28 Dec 2026 at 09:25 am
 
 ---
 
@@ -85,8 +86,10 @@
 
 ## Solutions
 
-### [solution1.cpp](./solution1.cpp)
-- **Language:** C++
+### [solution1.java](./solution1.java)
+- **Language:** Java
+- **Runtime:** 9 ms
+- **Memory:** 193.4 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
