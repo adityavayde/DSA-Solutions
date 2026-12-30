@@ -4,7 +4,7 @@
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-10B981?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
 ![Runtime](https://img.shields.io/badge/Runtime-7%20ms-blue?style=for-the-badge)
 
 </div>
@@ -73,10 +73,10 @@ The only distinct string is &quot;b&quot;. Since there are fewer than 3 distinct
 
 ## Solutions
 
-### [solution4.cpp](./solution4.cpp)
-- **Language:** C++
+### [solution4.java](./solution4.java)
+- **Language:** Java
 - **Runtime:** 7 ms
-- **Memory:** 18.4 MB
+- **Memory:** 46.4 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
