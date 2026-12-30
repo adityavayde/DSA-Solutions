@@ -4,8 +4,7 @@
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-10B981?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-5%20ms-blue?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
 
 </div>
 
@@ -17,7 +16,7 @@
 [View Problem](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
 
 ## Solved On
-31 Dec 2026 at 12:15 am
+31 Dec 2026 at 12:39 am
 
 ---
 
@@ -73,10 +72,8 @@ The only distinct string is &quot;b&quot;. Since there are fewer than 3 distinct
 
 ## Solutions
 
-### [solution3.cpp](./solution3.cpp)
-- **Language:** C++
-- **Runtime:** 5 ms
-- **Memory:** 18.3 MB
+### [solution1.java](./solution1.java)
+- **Language:** Java
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
