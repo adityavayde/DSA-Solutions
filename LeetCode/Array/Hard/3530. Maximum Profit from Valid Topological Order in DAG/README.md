@@ -4,8 +4,7 @@
 
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-EF4444?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
-![Runtime](https://img.shields.io/badge/Runtime-418%20ms-blue?style=for-the-badge)
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
 
 </div>
 
@@ -17,7 +16,7 @@
 [View Problem](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/)
 
 ## Solved On
-29 Dec 2026 at 11:33 pm
+31 Dec 2026 at 12:42 am
 
 ---
 
@@ -147,10 +146,8 @@
 
 ## Solutions
 
-### [solution1.java](./solution1.java)
-- **Language:** Java
-- **Runtime:** 418 ms
-- **Memory:** 153.3 MB
+### [solution2.cpp](./solution2.cpp)
+- **Language:** C++
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
