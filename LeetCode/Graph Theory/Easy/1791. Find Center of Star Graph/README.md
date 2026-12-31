@@ -16,7 +16,7 @@
 [View Problem](https://leetcode.com/problems/find-center-of-star-graph/)
 
 ## Solved On
-31 Dec 2026 at 08:40 pm
+31 Dec 2026 at 09:31 pm
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## Solutions
 
-### [solution3.cpp](./solution3.cpp)
+### [solution4.cpp](./solution4.cpp)
 - **Language:** C++
 
 ---
