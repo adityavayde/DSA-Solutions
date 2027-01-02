@@ -16,7 +16,7 @@
 [View Problem](https://takeuforward.org/practice/dsa/sort-an-array-of-0's-1's-and-2's?source=commit-45&tab=solution&solution=better)
 
 ## Solved On
-02 Jan 2027 at 08:48 am
+02 Jan 2027 at 08:49 am
 
 ---
 
@@ -43,7 +43,7 @@
 
 ## Solutions
 
-### [solution2.java](./solution2.java)
+### [solution3.java](./solution3.java)
 - **Language:** Java
 
 ---
