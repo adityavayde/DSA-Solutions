@@ -16,7 +16,7 @@
 [View Problem](https://takeuforward.org/practice/dsa/majority-element-i?source=commit-45&tab=solution&solution=optimal)
 
 ## Solved On
-01 Jan 2027 at 08:56 pm
+02 Jan 2027 at 10:15 pm
 
 ---
 
@@ -48,7 +48,7 @@
 
 ## Solutions
 
-### [solution2.java](./solution2.java)
+### [solution3.java](./solution3.java)
 - **Language:** Java
 
 ---
