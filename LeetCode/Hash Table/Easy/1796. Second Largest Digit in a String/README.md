@@ -4,7 +4,8 @@
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-10B981?style=for-the-badge)
 ![Platform: LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge)
+![Language: Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-2%20ms-blue?style=for-the-badge)
 
 </div>
 
@@ -16,7 +17,7 @@
 [View Problem](https://leetcode.com/problems/second-largest-digit-in-a-string/)
 
 ## Solved On
-02 Jan 2027 at 09:50 pm
+02 Jan 2027 at 09:51 pm
 
 ---
 
@@ -55,8 +56,10 @@
 
 ## Solutions
 
-### [solution1.cpp](./solution1.cpp)
-- **Language:** C++
+### [solution1.java](./solution1.java)
+- **Language:** Java
+- **Runtime:** 2 ms
+- **Memory:** 43.3 MB
 
 ---
 *Auto-committed via [SyncCodeX Extension](https://github.com)*
